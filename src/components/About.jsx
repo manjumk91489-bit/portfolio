@@ -26,7 +26,7 @@ const About = ({ style = {}, className = "", ...rest }) => {
         </h2>
         <p data-aos="fade-up">
           I am a detail-oriented and enthusiastic software engineer with hands-on
-          experience in full-stack development using Django, Python, and SQL. I
+          experience in full-stack development using SpringBoot, Java, and SQL. I
           have worked on building scalable and secure web applications,
           handling both frontend and backend tasks efficiently. Through my
           internship, I gained practical exposure to real-world development

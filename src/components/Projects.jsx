@@ -12,8 +12,6 @@ const projects = [
     techStack: ["React", "HTML", "CSS","Bootstrap","Javascript"],
     description:
       "This BMI Calculator project provides users with a simple and intuitive interface to calculate Body Mass Index using their weight and height values. Built with React and custom CSS, the calculator delivers a modern, fully responsive design with clear input fields and instant result feedback. The solution leverages SweetAlert to present user-friendly warning popups whenever required data is missing or invalid, improving input validation and ensuring a smooth user experience. In addition to computing BMI and indicating the standard health category (Underweight, Normal, Overweight, Obese), the app emphasizes accessibility and usability across devices through its clean layout and informative error handling.",
-    vercel: "https://bmi-calculator-six-indol.vercel.app/",
-    gitHub:"https://github.com/SAGAR12-art/BMICalculator",
   },
   {
     name: "Resume Generator",

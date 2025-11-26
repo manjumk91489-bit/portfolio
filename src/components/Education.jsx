@@ -24,7 +24,7 @@ const Education = () => {
           </div>
 
           <div className="edu-right" data-aos="fade-left">
-            <p>MDRS, Baraguru</p>
+            <p>Jyothi English Medium School, Ark</p>
           </div>
         </div>
 
@@ -50,7 +50,7 @@ const Education = () => {
             <h5><strong>2021–2025</strong></h5>
             <p>
               <strong>
-                Bachelor of Engineering <br />
+                Bachelor of Technology <br />
                 (Electronics and Communication Engineering)
               </strong>
             </p>
@@ -61,7 +61,7 @@ const Education = () => {
           </div>
 
           <div className="edu-right" data-aos="fade-left">
-            <p>PES College Of Engineering, Mandya</p>
+            <p>Presidency University, Bengaluru</p>
           </div>
         </div>
       </div>

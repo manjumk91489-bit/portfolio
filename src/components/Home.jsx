@@ -1,6 +1,6 @@
 // Home.jsx
 import React, { useEffect, useState } from "react";
-import sagarPhoto from "../assets/sagar.jpg";
+import ManjuPhoto from "../assets/manju.jpg";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
@@ -52,9 +52,9 @@ const Home = () => {
       className="vh-100 d-flex flex-column justify-content-center align-items-center bg-light text-center position-relative"
     >
       <img
-        src={sagarPhoto}
-        alt="Sagar H N"
-        className="home-photo mb-4 rounded-circle shadow"
+        src={ManjuPhoto}
+        alt="Manju M K"
+        className="home-photo mb-4"
         style={{ width: "100px", height: "100px" }}
         data-aos="fade-up"
       />
@@ -62,7 +62,7 @@ const Home = () => {
       <h1 className="home-greeting mb-3" data-aos="fade-up">
         Hi There, it's me <br />
         <span className="text-primary">
-          <strong>Sagar</strong>
+          <strong>Manju M K</strong>
         </span>
       </h1>
 
@@ -80,7 +80,7 @@ const Home = () => {
 
       <div className="d-flex gap-3 mt-2 mb-0" data-aos="fade-up">
         <a
-          href="https://www.linkedin.com/in/sagar-h-n-34a08a259/"
+          href="https://www.linkedin.com/in/manju-m-k-3a2a70373"
           target="_blank"
           rel="noreferrer"
           className="btn"
@@ -94,7 +94,7 @@ const Home = () => {
           LinkedIn
         </a>
         <a
-          href="https://github.com/SAGAR12-art"
+          href="https://github.com/manjumk91489-bit"
           target="_blank"
           rel="noreferrer"
           className="btn"
@@ -106,20 +106,6 @@ const Home = () => {
           }}
         >
           GitHub
-        </a>
-        <a
-          href="https://leetcode.com/u/sagar0831/"
-          target="_blank"
-          rel="noreferrer"
-          className="btn"
-          style={{
-            backgroundColor: "#FCA121",
-            color: "white",
-            width: "100px",
-            borderRadius: "25px",
-          }}
-        >
-          LeetCode
         </a>
       </div>
     </section>
